@@ -737,6 +737,7 @@ PRODUCT_PACKAGES += \
     libswregistrationalgo \
     libthermalclient \
     libvidhance \
+    libvidhance_stabilizer \
     libvl53l1_daemon_main \
     libwvhidl \
     libxtadapter \

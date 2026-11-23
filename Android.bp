@@ -19524,3 +19524,22 @@ install_symlink {
     installed_location: "bin/expat",
     symlink_target: "/vendor/bin/motobox",
 }
+
+cc_prebuilt_library_shared {
+    name: "libvidhance_stabilizer",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libvidhance_stabilizer.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    soc_specific: true,
+}
